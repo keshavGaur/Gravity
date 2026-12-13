@@ -1,0 +1,4 @@
+tenant_id,sku_id,status
+T1,SKU-RECRUIT,enabled
+T1,SKU-WORKLIFE,enabled
+T2,SKU-PAYROLL,disabled

@@ -1,0 +1,4 @@
+user_id,first_name,middle_name,last_name,tenant_id,status
+U1,Asha,,Iyer,T1,active
+U2,John,Paul,Smith,T2,active
+U3,Meera,,,T1,inactive

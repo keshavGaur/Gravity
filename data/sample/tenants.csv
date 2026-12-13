@@ -1,0 +1,4 @@
+tenant_id,tenant_name,industry,region,enabled_on,arr,status,csm
+T1,Acme Corp,Manufacturing,APAC,2024-04-01,125000.50,active,Priya Sharma
+T2,Globex,IT Services,EMEA,2023-11-15,98000,active,
+T3,Initech,BFSI,India,,,inactive,Rahul Verma
